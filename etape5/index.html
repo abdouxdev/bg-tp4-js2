@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etape 5 - Insertion via des champs de saisie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="table_container">
+        <!-- Formulaire de saisie, juste au-dessus du tableau -->
+        <div id="form_container">
+            <div id="form">
+                <label>Nom: <input type="text" id="form_nom"></label>
+                <label>Prénom: <input type="text" id="form_prenom"></label>
+                <label>Points: <input type="number" id="form_points"></label>
+                <button id="btn_add" class="btn-add">Ajouter</button>
+            </div>
+        </div>
+
+        <table id="Table">
+            <tr>
+                <th class="col_number">N°</th>
+                <th class="col_text">Nom</th>
+                <th class="col_text">Prenom</th>
+                <th class="col_number">Points</th>
+                <th class="col_chkbox">Select</th>
+            </tr>
+        </table>
+
+        <!-- Espace "Résumé" : nombre de lignes + total des points -->
+        <div id="summary">
+            <span id="p2">0 ligne(s)</span>
+            <span id="p3">Total point(s)= 0</span>
+        </div>
+
+        <button id="console">Console Tableau</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

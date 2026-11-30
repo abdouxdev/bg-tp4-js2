@@ -1,0 +1,37 @@
+/* Conteneur : centrage du tableau + police globale Calibri */
+#table_container {
+    font-family: Calibri, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+#table_container table {
+    border-collapse: collapse;
+    width: 80%;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #0288c7;
+    color: white;
+}
+
+.col_number {
+    width: 8%;
+}
+
+.col_text {
+    width: 38%;
+}
+
+.col_chkbox {
+    width: 8%;
+}

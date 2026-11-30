@@ -1,0 +1,72 @@
+/* Conteneur : centrage du tableau + police globale Calibri */
+#table_container {
+    font-family: Calibri, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+#table_container table {
+    border-collapse: collapse;
+    width: 80%;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #0288c7;
+    color: white;
+}
+
+.col_number {
+    width: 8%;
+}
+
+.col_text {
+    width: 38%;
+}
+
+.col_chkbox {
+    width: 8%;
+}
+
+/* Formulaire de saisie */
+#form_container {
+    width: 80%;
+    margin-bottom: 10px;
+}
+
+#form {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+#form label {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+}
+
+#form input {
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+/* Espace "Résumé" : nombre de lignes à gauche, total à droite */
+#summary {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin-top: 10px;
+    font-weight: bold;
+}
