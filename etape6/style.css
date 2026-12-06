@@ -29,11 +29,29 @@ th {
 }
 
 .col_text {
-    width: 38%;
+    width: 37%;
+}
+
+td.col_text {
+    text-align: left;
 }
 
 .col_chkbox {
-    width: 8%;
+    width: 10%;
+}
+
+/* Libellé + checkbox maître dans l'entête */
+.select-all-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+/* Mise en évidence de la ligne en cours de modification */
+tr.editing {
+    background-color: #fff8e1;
 }
 
 /* Formulaire de saisie */
@@ -82,17 +100,26 @@ th {
     justify-content: space-between;
     width: 80%;
     margin-top: 10px;
+    padding: 8px 12px;
+    box-sizing: border-box;
+    background-color: #f4f8fb;
+    border: 1px solid #d6e6f2;
+    border-radius: 4px;
     font-weight: bold;
 }
 
-/* Boutons de contrôle */
+/* Boutons de contrôle alignés à droite sous le tableau */
 #container_btn {
     display: flex;
+    justify-content: flex-end;
     gap: 10px;
-    margin-top: 10px;
+    width: 80%;
+    margin-top: 12px;
 }
 
 .btn-add,
+.btn-edit,
+.btn-cancel,
 .btn-del,
 .btn-consol {
     padding: 8px 16px;
@@ -107,6 +134,14 @@ th {
     background-color: #2e9e4f;
 }
 
+.btn-edit {
+    background-color: #f0ad4e;
+}
+
+.btn-cancel {
+    background-color: #6c757d;
+}
+
 .btn-consol {
     background-color: #0288c7;
 }
@@ -117,6 +152,14 @@ th {
 
 .btn-add:hover {
     background-color: #278a45;
+}
+
+.btn-edit:hover {
+    background-color: #ec971f;
+}
+
+.btn-cancel:hover {
+    background-color: #5a6268;
 }
 
 .btn-consol:hover {

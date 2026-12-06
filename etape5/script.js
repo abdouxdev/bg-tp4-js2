@@ -86,16 +86,17 @@ function doNewData() {
     const elt_prenom = document.getElementById("form_prenom");
     const elt_points = document.getElementById("form_points");
 
-    // Lecture des valeurs saisies.
-    const nom = elt_nom.value;
-    const prenom = elt_prenom.value;
-    // parseInt convertit le texte saisi en entier (cours : conversion de types).
-    const points = parseInt(elt_points.value);
+    // Lecture et nettoyage des valeurs saisies (suppression des espaces superflus).
+    const nom = elt_nom.value.trim();
+    const prenom = elt_prenom.value.trim();
+    const rawPoints = elt_points.value.trim();
+    // parseInt en base 10 convertit le texte saisi en entier (cours : conversion de types).
+    const points = parseInt(rawPoints, 10);
 
-    // Saisie contrôlée : aucun champ ne doit être vide.
-    if (nom === "" || prenom === "" || isNaN(points)) {
+    // Saisie contrôlée : aucun champ ne doit être vide et les points doivent être un entier positif ou nul.
+    if (nom === "" || prenom === "" || rawPoints === "" || Number.isNaN(points) || points < 0 || !/^\d+$/.test(rawPoints)) {
         // alert() de l'objet Window pour prévenir l'utilisateur.
-        alert("Formulaire incomplet !");
+        alert("Formulaire incomplet ou points invalides !");
         return;
     }
 

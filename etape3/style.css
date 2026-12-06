@@ -32,6 +32,10 @@ th {
     width: 38%;
 }
 
+td.col_text {
+    text-align: left;
+}
+
 .col_chkbox {
     width: 8%;
 }

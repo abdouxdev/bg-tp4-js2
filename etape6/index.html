@@ -3,24 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Etape 6 - Suppression des lignes selectionnees</title>
+    <title>Étape 6 - Mini-application CRUD-Persons</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div id="table_container">
-        <!-- Formulaire de saisie, juste au-dessus du tableau -->
+        <!-- Formulaire de saisie / modification, juste au-dessus du tableau -->
         <div id="form_container">
             <div id="form">
                 <label>Nom: <input type="text" id="form_nom"></label>
                 <label>Prénom: <input type="text" id="form_prenom"></label>
-                <label>Points: <input type="number" id="form_points"></label>
+                <label>Points: <input type="number" id="form_points" min="0"></label>
                 <button id="btn_add" class="btn-add">Ajouter</button>
+                <button id="btn_cancel" class="btn-cancel" hidden>Annuler</button>
             </div>
 
             <!-- Bonus 2 : recherche par nom/prénom -->
             <div id="search_container">
-                <input type="text" id="search" placeholder="Rechercher un nom...">
+                <input type="text" id="search" placeholder="Rechercher un nom ou prénom...">
             </div>
         </div>
 
@@ -28,11 +29,14 @@
             <tr>
                 <th class="col_number">N°</th>
                 <th class="col_text">Nom</th>
-                <th class="col_text">Prenom</th>
+                <th class="col_text">Prénom</th>
                 <th class="col_number">Points</th>
                 <th class="col_chkbox">
-                    <!-- Bonus 1 : case "tout sélectionner" -->
-                    <input type="checkbox" id="select_all" title="Tout sélectionner">
+                    <!-- Bonus 1 : case "tout sélectionner" avec libellé "Select" -->
+                    <label class="select-all-label" title="Tout sélectionner">
+                        Select
+                        <input type="checkbox" id="select_all" title="Tout sélectionner">
+                    </label>
                 </th>
             </tr>
         </table>
@@ -43,8 +47,10 @@
             <span id="p3">Total point(s)= 0</span>
         </div>
 
+        <!-- Boutons de contrôle CRUD + Bonus 3 (tri) -->
         <div id="container_btn">
             <button id="console" class="btn-consol">Console Tableau</button>
+            <button id="modifier" class="btn-edit">Modifier</button>
             <button id="supprimer" class="btn-del">Supprimer</button>
             <!-- Bonus 3 : tri par points -->
             <button id="sort" class="btn-consol">Trier par points</button>

@@ -32,6 +32,10 @@ th {
     width: 38%;
 }
 
+td.col_text {
+    text-align: left;
+}
+
 .col_chkbox {
     width: 8%;
 }
@@ -69,4 +73,19 @@ th {
     width: 80%;
     margin-top: 10px;
     font-weight: bold;
+}
+
+/* Bouton d'ajout */
+.btn-add {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    background-color: #2e9e4f;
+    color: white;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.btn-add:hover {
+    background-color: #278a45;
 }
